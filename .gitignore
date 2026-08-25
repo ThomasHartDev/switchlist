@@ -1,0 +1,50 @@
+# Local spec and agent notes. Public README.md is committed separately.
+SPEC.md
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.claude/
+.grok/
+.cursor/
+.aider*
+.continue/
+.windsurf/
+.clinerules
+.github/copilot-instructions.md
+copilot-instructions.md
+
+# Bazel
+/bazel-bin
+/bazel-out
+/bazel-testlogs
+/bazel-switchlist
+user.bazelrc
+.bazelrc.user
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Go
+vendor/
+
+# Local agent / machine
+.task/
+.claude-subagents/
+.dev-server.json
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
